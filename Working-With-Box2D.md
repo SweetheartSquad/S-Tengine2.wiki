@@ -1,2 +1,3 @@
 Let's go through a simple example on how to create and use a Box2D Sprite/MeshEntity.
-In order to create a Box2D Entity a Box2DWorld is required. This class is a simple wrapper for b2World
+
+In order to create a Box2D Entity(Box2DSprite/Box2DMeshEntity - Both of which derive from NodeBox2DBody) a Box2DWorld is required. This class is a simple wrapper for b2World. When a NodeBox2DBody is created it takes a Box2DWorld instance. A b2Body is automatically created for the node using the Box2DWorld instance. 

@@ -8,8 +8,8 @@ In order for a Box2D body to collide in the world it must have a fixture. A fixt
 
 
 TODO:
-Debug Drawer
-Different Collider Types
-Filters
-Contact Listeners
-Code Examples for Everything
+Debug Drawer,
+Different Collider Types,
+Filters,
+Contact Listeners,
+Code Examples for Everything,
